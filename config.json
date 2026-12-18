@@ -23,7 +23,7 @@
       "branch": "main",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
-    },
+    }
   },
   "cli": {
     "repo": "MorpheApp/morphe-desktop",
