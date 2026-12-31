@@ -24,13 +24,6 @@
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
     },
-    "com.pinterest": {
-      "name": "hushpinterest",
-      "repo": "SysAdminDoc/HushPinterest",
-      "branch": "main",
-      "apkmirror_path": "pinterest/pinterest-one-destination-for-a-world-of-inspiration",
-      "display_name": "HushPinterest"
-    }
   },
   "cli": {
     "repo": "MorpheApp/morphe-desktop",
